@@ -1,5 +1,7 @@
 # 🚀 Session 4 – HTML Practice Project
 
+🔗 **Live demo:** [https://gaber111.github.io/Session-04/](https://gaber111.github.io/Session-04/)
+
 ## 📖 1. Project Overview
 
 This is an educational, beginner-level project designed to practice and master fundamental **HTML5 concepts**.
